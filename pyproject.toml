@@ -1,0 +1,7 @@
+[project]
+name = "python-in-practice-2027"
+version = "1.0.0"
+description = "Public curriculum, runnable exercises, event documentation, and learning resources for Python in Practice 2027 (GDG on Campus Zetech)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
