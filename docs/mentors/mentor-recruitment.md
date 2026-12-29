@@ -18,4 +18,4 @@ We are recruiting **6 volunteer mentors** for **Python in Practice 2027** (Frida
 
 ## Contact
 
-`[INSERT CONFIRMED ORGANISER EMAIL ADDRESS]` *(placeholder — awaiting confirmation)*
+[gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)

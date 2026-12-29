@@ -19,4 +19,4 @@ Yes! Venue/facilities, connectivity, refreshments, printing, temporary laptop ac
 Only photographs and recordings taken with appropriate participant consent and approved by organisers may be shared.
 
 **Q: How do we express interest?**  
-Write to `[INSERT CONFIRMED ORGANISER EMAIL ADDRESS]` *(placeholder — awaiting confirmation)*.
+Write to [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke).

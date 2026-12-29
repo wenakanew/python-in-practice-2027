@@ -5,7 +5,7 @@
 **Proposed Venue:** Zetech University, Ruiru, Kiambu County, Kenya *(subject to confirmation)*  
 **Expected Attendance:** 60 participants · **Planned Mentors:** 6 (10:1 target ratio)  
 **Registration Page:** https://gdg.community.dev/events/details/google-gdg-on-campus-zetech-university-ruiru-kenya-presents-python-in-practice-2027/  
-**Partnership Contact:** `[INSERT CONFIRMED ORGANISER EMAIL ADDRESS]` *(placeholder — awaiting confirmation)*
+**Partnership Contact:** [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)
 
 ---
 
@@ -133,5 +133,5 @@ Supporting Python in Practice 2027 helps:
 
 To discuss cash or in-kind support, contact **GDG on Campus Zetech** at:
 
-**Email:** `[INSERT CONFIRMED ORGANISER EMAIL ADDRESS]`  
+**Email:** [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)  
 **Event Registration:** https://gdg.community.dev/events/details/google-gdg-on-campus-zetech-university-ruiru-kenya-presents-python-in-practice-2027/

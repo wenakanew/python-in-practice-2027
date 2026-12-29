@@ -16,7 +16,7 @@ This repository contains public educational materials, runnable Python exercises
 If you discover a security issue in any code example, dependency configuration, or the event website:
 
 1. Do **not** open a public issue containing exploit details or exposed secrets.
-2. Contact the organisers privately at: `[INSERT CONFIRMED ORGANISER EMAIL ADDRESS]`
+2. Contact the organisers privately at: [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)
 3. Include a concise description of the issue, the affected file path, and steps to reproduce.
 
 ## Educational Code Disclaimer

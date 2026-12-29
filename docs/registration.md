@@ -14,8 +14,8 @@ Register on the official GDG on Campus Zetech event page:
 ## Organiser & Partnership Contact
 
 - **Organiser:** GDG on Campus Zetech
-- **Partnership / Sponsorship Email:** `[INSERT CONFIRMED ORGANISER EMAIL ADDRESS]` *(placeholder — awaiting confirmation)*
-- **Code of Conduct Reporting Email:** `[INSERT CONFIRMED REPORTING EMAIL ADDRESS]` *(placeholder — awaiting confirmation)*
+- **Partnership / Sponsorship Email:** [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)
+- **Code of Conduct Reporting Email:** [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)
 
 > **Notice:** Please do not assume sponsorship inquiries or speaker nominations are confirmed until organisers reply through the confirmed official contact channel.
 

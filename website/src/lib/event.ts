@@ -14,8 +14,8 @@ export const EVENT = {
   technicalHours: 6,
   registrationUrl:
     "https://gdg.community.dev/events/details/google-gdg-on-campus-zetech-university-ruiru-kenya-presents-python-in-practice-2027/",
-  contactEmailPlaceholder: "[INSERT CONFIRMED ORGANISER EMAIL ADDRESS]",
-  reportingEmailPlaceholder: "[INSERT CONFIRMED REPORTING EMAIL ADDRESS]",
+  contactEmail: "gdgzetech@zetech.ac.ke",
+  reportingEmail: "gdgzetech@zetech.ac.ke",
   brandingDisclaimer:
     "GDG on Campus Zetech is the event organiser. Google is not funding, sponsoring, or officially endorsing this particular event. Contributors from Microsoft, Google, Google Developer Experts, Microsoft Developer Advocates, industry engineering teams, and the Python community are potential invited contributors whose participation is not yet confirmed.",
 } as const;

@@ -59,11 +59,14 @@ export default function RegisterPage() {
             Organiser: <strong>{EVENT.organiser}</strong>
           </p>
           <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-slate-500">
-            Email (placeholder pending confirmation)
+            Email
           </p>
-          <code className="mt-1 inline-block rounded bg-amber-50 px-2.5 py-1.5 font-mono-code text-xs text-amber-900 border border-amber-200">
-            {EVENT.contactEmailPlaceholder}
-          </code>
+          <a
+            href={`mailto:${EVENT.contactEmail}`}
+            className="mt-1 inline-block rounded border border-blue-200 bg-blue-50 px-2.5 py-1.5 font-mono-code text-xs font-semibold text-blue-900 hover:bg-blue-100"
+          >
+            {EVENT.contactEmail}
+          </a>
         </div>
 
         <div className="rounded-xl border border-slate-200 bg-white p-6">
@@ -74,11 +77,14 @@ export default function RegisterPage() {
             All attendees, mentors, speakers, and partners must follow our Code of Conduct.
           </p>
           <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-slate-500">
-            Reporting Email (placeholder pending confirmation)
+            Reporting Email
           </p>
-          <code className="mt-1 inline-block rounded bg-amber-50 px-2.5 py-1.5 font-mono-code text-xs text-amber-900 border border-amber-200">
-            {EVENT.reportingEmailPlaceholder}
-          </code>
+          <a
+            href={`mailto:${EVENT.reportingEmail}`}
+            className="mt-1 inline-block rounded border border-teal-200 bg-teal-50 px-2.5 py-1.5 font-mono-code text-xs font-semibold text-teal-900 hover:bg-teal-100"
+          >
+            {EVENT.reportingEmail}
+          </a>
           <p className="mt-3 text-sm">
             <Link href="/code-of-conduct/" className="font-semibold text-blue-700 hover:underline">
               Read Code of Conduct &amp; Reporting Procedure &rarr;

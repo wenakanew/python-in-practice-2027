@@ -121,13 +121,13 @@ def main() -> int:
     if "NOT secured" not in budget_text:
         errors.append("Budget doc must clearly mark USD 300 as prospective / NOT secured.")
 
-    # 5. Placeholder checks
+    # 5. Contact & reporting email checks
     reg_text = (ROOT / "docs/registration.md").read_text(encoding="utf-8")
-    if "[INSERT CONFIRMED ORGANISER EMAIL ADDRESS]" not in reg_text:
-        errors.append("Organisation contact email placeholder missing in docs/registration.md")
+    if "gdgzetech@zetech.ac.ke" not in reg_text:
+        errors.append("Confirmed organiser email missing in docs/registration.md")
     coc_text = (ROOT / "docs/code-of-conduct.md").read_text(encoding="utf-8")
-    if "[INSERT CONFIRMED REPORTING EMAIL ADDRESS]" not in coc_text:
-        errors.append("Code of Conduct reporting email placeholder missing in docs/code-of-conduct.md")
+    if "gdgzetech@zetech.ac.ke" not in coc_text:
+        errors.append("Confirmed reporting email missing in docs/code-of-conduct.md")
 
     # 6. Secret scan across text files
     for path in ROOT.rglob("*"):

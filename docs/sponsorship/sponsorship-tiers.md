@@ -38,4 +38,4 @@ Potential benefits:
 
 ## Contact
 
-`[INSERT CONFIRMED ORGANISER EMAIL ADDRESS]` *(placeholder — awaiting confirmation)*
+[gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)

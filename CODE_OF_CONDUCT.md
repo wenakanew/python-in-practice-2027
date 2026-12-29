@@ -53,7 +53,7 @@ Organisers commit to reasonable accessibility planning within the event budget (
 If you experience or witness unacceptable behaviour, or have any safety concern:
 
 - **In person:** Speak directly to any clearly identified GDG on Campus Zetech organiser or session mentor.
-- **By email:** `[INSERT CONFIRMED REPORTING EMAIL ADDRESS]` *(placeholder — to be confirmed and published prior to registration closing)*
+- **By email:** [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)
 
 For the detailed step-by-step response workflow, confidentiality guarantees, anti-retaliation policy, and emergency escalation guidelines, see the [Reporting Procedure](docs/reporting-procedure.md).
 

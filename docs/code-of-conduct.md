@@ -29,7 +29,7 @@ Python in Practice 2027 welcomes everyone regardless of experience level, age, g
 ## Reporting a Concern
 
 - **In person:** Speak to any clearly identified GDG on Campus Zetech organiser or session mentor.
-- **By email:** `[INSERT CONFIRMED REPORTING EMAIL ADDRESS]` *(placeholder — to be confirmed and published prior to the event)*
+- **By email:** [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)
 
 See the full [Reporting Procedure](reporting-procedure.md) for response steps, confidentiality principles, anti-retaliation protections, and emergency escalation.
 

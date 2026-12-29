@@ -1,7 +1,7 @@
 # Code of Conduct Reporting & Response Procedure
 
 **Event:** Python in Practice 2027 (GDG on Campus Zetech)  
-**Designated Reporting Email:** `[INSERT CONFIRMED REPORTING EMAIL ADDRESS]` *(placeholder — to be confirmed prior to event)*  
+**Designated Reporting Email:** [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)  
 **In-Person Escalation:** Any clearly identified GDG on Campus Zetech Lead Organiser or Venue Host at the registration desk.
 
 ---

@@ -141,6 +141,6 @@ Full breakdown: [`docs/sponsorship/budget.md`](docs/sponsorship/budget.md).
 ## Contact
 
 - **Organiser:** GDG on Campus Zetech
-- **Partnership / Sponsorship Email:** `[INSERT CONFIRMED ORGANISER EMAIL ADDRESS]` *(placeholder — awaiting confirmation)*
-- **Code of Conduct Reporting Email:** `[INSERT CONFIRMED REPORTING EMAIL ADDRESS]` *(placeholder — awaiting confirmation)*
+- **Partnership / Sponsorship Email:** [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)
+- **Code of Conduct Reporting Email:** [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)
 - **Registration:** https://gdg.community.dev/events/details/google-gdg-on-campus-zetech-university-ruiru-kenya-presents-python-in-practice-2027/

@@ -179,9 +179,12 @@ export default function SponsorshipPage() {
         <h2 className="text-lg font-bold">Partnership Contact</h2>
         <p className="mt-2 text-sm text-slate-300">
           Organiser: <strong>{EVENT.organiser}</strong> &middot; Partnership email:{" "}
-          <code className="rounded bg-slate-800 px-2 py-0.5 font-mono-code text-xs text-amber-300">
-            {EVENT.contactEmailPlaceholder}
-          </code>
+          <a
+            href={`mailto:${EVENT.contactEmail}`}
+            className="rounded bg-slate-800 px-2 py-0.5 font-mono-code text-xs text-teal-300 hover:text-teal-200 hover:underline"
+          >
+            {EVENT.contactEmail}
+          </a>
         </p>
       </section>
     </div>
