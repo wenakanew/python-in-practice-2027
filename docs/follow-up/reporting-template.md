@@ -17,8 +17,8 @@ Briefly summarise what took place, how the day ran against the planned agenda (8
 
 | Metric | Planned | Actual | Notes |
 |---|---:|---:|---|
-| Registered participants | 60+ | `[___]` | |
-| Checked-in attendees | 60 | `[___]` | |
+| Registered participants | 100+ | `[___]` | |
+| Checked-in attendees | 100+ | `[___]` | |
 | Active mentors | 6 | `[___]` | Ratio achieved: `[___ : 1]` |
 | Build Challenge teams | ~8–12 | `[___]` | |
 

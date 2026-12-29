@@ -26,7 +26,7 @@ For the **Developer Spotlight: Building Beyond the Classroom** panel (4:30 – 4
 
 ## 3. Open Volunteer Mentor Positions (6 Planned)
 
-We plan to recruit **6 volunteer mentors** to achieve a target **10:1 participant-to-mentor ratio** for approximately 60 participants.
+We plan to recruit **6 volunteer mentors** to achieve a target **10:1 participant-to-mentor ratio** for approximately 100+ participants.
 
 | Position | Focus Area | Status |
 |---|---|---|

@@ -9,7 +9,7 @@ Register on the official GDG on Campus Zetech event page:
 - **Date:** Friday, June 18, 2027
 - **Time:** 8:00 AM – 5:00 PM EAT (UTC+3)
 - **Proposed Venue:** Zetech University, Ruiru, Kiambu County, Kenya *(subject to confirmation)*
-- **Expected Capacity:** 60 participants
+- **Expected Capacity:** 100+ participants
 
 ## Organiser & Partnership Contact
 

@@ -4,7 +4,7 @@
 
 University students and emerging developers in Kenya often encounter Python as isolated syntax exercises — writing loops or textbook scripts without experiencing how real software is structured, tested, exposed as an API, integrated with AI safely, and delivered collaboratively.
 
-**Python in Practice 2027**, organised by **GDG on Campus Zetech**, is a focused one-day, in-person, hands-on workshop designed to bridge that gap. Over **six hours of structured technical instruction**, approximately **60 participants** will progress from clean, maintainable Python code to building and testing a FastAPI backend, integrating a provider-neutral AI triage workflow, and collaborating in teams to ship a documented prototype.
+**Python in Practice 2027**, organised by **GDG on Campus Zetech**, is a focused one-day, in-person, hands-on workshop designed to bridge that gap. Over **six hours of structured technical instruction**, approximately **100+ participants** will progress from clean, maintainable Python code to building and testing a FastAPI backend, integrating a provider-neutral AI triage workflow, and collaborating in teams to ship a documented prototype.
 
 ## The Learning Gap We Address
 

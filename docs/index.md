@@ -4,7 +4,7 @@
 **Organiser:** GDG on Campus Zetech (student developer community at Zetech University)  
 **Date:** Friday, June 18, 2027 · 8:00 AM – 5:00 PM EAT (UTC+3)  
 **Proposed Venue:** Zetech University, Ruiru, Kiambu County, Kenya *(subject to confirmation)*  
-**Expected Attendance:** 60 participants · **Planned Mentors:** 6 (10:1 target ratio, subject to confirmation)  
+**Expected Attendance:** 100+ participants · **Planned Mentors:** 6 (10:1 target ratio, subject to confirmation)  
 **Technical Learning Duration:** 6 hours (4 × 90-minute hands-on sessions)  
 **Registration:** [GDG Community Event Page](https://gdg.community.dev/events/details/google-gdg-on-campus-zetech-university-ruiru-kenya-presents-python-in-practice-2027/)
 

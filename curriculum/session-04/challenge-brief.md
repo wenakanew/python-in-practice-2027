@@ -53,4 +53,4 @@ Every team submits:
 | 4:10 – 4:25 PM | 15 min | Demonstrations & Reflection | Share working prototypes and lessons learned. |
 | 4:25 – 4:30 PM | 5 min | Submission & Wrap-up | Confirm project links/folders are recorded and reset room for panel. |
 
-> **Logistics Note for Multiple Teams:** With ~60 participants in teams of 5–8 (roughly 8–12 teams), individual 3-minute stage demos exceed 15 minutes. Facilitators may use either **lightning 90-second demos for 6 selected teams + shared showcase** or **parallel table gallery demos** so every team gets mentor and peer feedback inside the 15-minute window.
+> **Logistics Note for Multiple Teams:** With 100+ participants in teams of 5–8 (roughly 12–20 teams), individual 3-minute stage demos exceed 15 minutes. Facilitators may use either **lightning 90-second demos for 6 selected teams + shared showcase** or **parallel table gallery demos** so every team gets mentor and peer feedback inside the 15-minute window.

@@ -1,6 +1,6 @@
 # Mentor Recruitment Guide — Python in Practice 2027
 
-We are recruiting **6 volunteer mentors** for **Python in Practice 2027** (Friday, June 18, 2027, proposed venue: Zetech University, Ruiru, Kenya) to maintain a supportive **10:1 participant-to-mentor ratio** for approximately 60 attendees.
+We are recruiting **6 volunteer mentors** for **Python in Practice 2027** (Friday, June 18, 2027, proposed venue: Zetech University, Ruiru, Kenya) to maintain a supportive **10:1 participant-to-mentor ratio** for approximately 100+ attendees.
 
 ## What We Look For
 

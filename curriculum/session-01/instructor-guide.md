@@ -1,7 +1,7 @@
 # Session 1 Instructor Guide — Python Under the Hood
 
 **Duration:** 90 minutes (9:15 AM – 10:45 AM EAT)  
-**Target Audience:** University students and emerging Python developers (expected 60 participants; 6 planned mentors, 10:1 ratio)  
+**Target Audience:** University students and emerging Python developers (expected 100+ participants; 6 planned mentors, 10:1 target ratio)  
 **Tools Required:** Python 3.11+, VS Code (or any editor), terminal, `pytest`
 
 ---
@@ -40,7 +40,7 @@ By the end of Session 1, participants will be able to:
 ## Live-Coding Talking Points
 
 ### 1. Diagnosing `demo/legacy_registrations.py`
-Ask the room: *"If this script breaks on Friday morning with 60 registrations, what makes it painful to fix?"*
+Ask the room: *"If this script breaks on Friday morning with 100+ registrations, what makes it painful to fix?"*
 Guide responses to these six concrete issues:
 1. Cryptic names (`proc`, `d`, `r`, `x`, `t`) hide intent.
 2. One function parses, normalises, counts, and prints — impossible to unit-test cleanly.

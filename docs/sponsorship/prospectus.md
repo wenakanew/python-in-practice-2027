@@ -3,7 +3,7 @@
 **Organiser:** GDG on Campus Zetech (student developer community at Zetech University)  
 **Date:** Friday, June 18, 2027 · 8:00 AM – 5:00 PM EAT (UTC+3)  
 **Proposed Venue:** Zetech University, Ruiru, Kiambu County, Kenya *(subject to confirmation)*  
-**Expected Attendance:** 60 participants · **Planned Mentors:** 6 (10:1 target ratio)  
+**Expected Attendance:** 100+ participants · **Planned Mentors:** 6 (10:1 target ratio)  
 **Registration Page:** https://gdg.community.dev/events/details/google-gdg-on-campus-zetech-university-ruiru-kenya-presents-python-in-practice-2027/  
 **Partnership Contact:** [gdgzetech@zetech.ac.ke](mailto:gdgzetech@zetech.ac.ke)
 
@@ -11,7 +11,7 @@
 
 ## 1. Event Overview
 
-**Python in Practice 2027** is a one-day, in-person, hands-on Python workshop organised by **GDG on Campus Zetech**. Designed to bridge classroom theory and practical software engineering, the workshop brings together approximately **60 university students and emerging developers** for:
+**Python in Practice 2027** is a one-day, in-person, hands-on Python workshop organised by **GDG on Campus Zetech**. Designed to bridge classroom theory and practical software engineering, the workshop brings together approximately **100+ university students and emerging developers** for:
 
 - **Six hours of structured, hands-on Python instruction** (4 × 90-minute sessions)
 - Live coding and modern software engineering practices (type hints, error handling, `pytest`, virtual environments)
@@ -26,7 +26,7 @@
 
 ## 2. Expected Audience
 
-The workshop targets approximately **60 attendees**, including:
+The workshop targets approximately **100+ attendees**, including:
 
 - University students
 - Computer Science and Information Technology students
@@ -35,7 +35,7 @@ The workshop targets approximately **60 attendees**, including:
 - Aspiring backend developers
 - Individuals interested in AI and machine learning
 
-*We do not publish speculative demographic breakdowns or claim confirmed attendance beyond the expected planning estimate of 60 participants.*
+*We do not publish speculative demographic breakdowns or claim confirmed attendance beyond the expected planning estimate of 100+ participants.*
 
 ---
 
@@ -58,7 +58,7 @@ All figures below are **planning estimates pending actual vendor quotations**:
 
 | Budget Line Item | Amount (USD) | Purpose |
 |---|---:|---|
-| Meals and refreshments | 600 | Morning coffee/snacks, lunch, and afternoon refreshments for ~60 participants + mentors |
+| Meals and refreshments | 600 | Morning coffee/snacks, lunch, and afternoon refreshments for 100+ participants + mentors |
 | Venue and facilities | 250 | Proposed room setup, AV/projector, seating, and facilities support |
 | Internet and technical support | 150 | Reliable workshop connectivity and technical backup |
 | Printed learning materials | 100 | Quick-reference sheets, planning canvases, and sign-in/feedback prints |

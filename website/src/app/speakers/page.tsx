@@ -88,7 +88,7 @@ export default function SpeakersPage() {
             </h2>
             <p className="mt-1 text-sm text-slate-600">
               6 mentors planned to achieve a target <strong>10:1</strong> participant-to-mentor
-              ratio (~60 expected attendees).
+              ratio (100+ expected attendees).
             </p>
           </div>
           <StatusBadge variant="open">6 Open Roles</StatusBadge>

@@ -8,7 +8,7 @@ export const EVENT = {
   timezone: "East Africa Time (UTC+3)",
   venue: "Zetech University, Ruiru, Kiambu County, Kenya",
   venueStatus: "Proposed venue — subject to confirmation",
-  expectedParticipants: 60,
+  expectedParticipants: "100+",
   plannedMentors: 6,
   mentorRatio: "10:1",
   technicalHours: 6,

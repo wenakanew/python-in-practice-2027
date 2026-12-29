@@ -21,7 +21,7 @@ export default function RegisterPage() {
         <h2 className="text-2xl font-bold">Official Registration Page</h2>
         <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-300">
           Reserve your spot on the official GDG on Campus Zetech event page. Expected
-          workshop capacity is approximately {EVENT.expectedParticipants} participants.
+          workshop capacity is {EVENT.expectedParticipants} participants.
         </p>
 
         <div className="mt-5 grid gap-3 text-sm text-slate-300 sm:grid-cols-3">

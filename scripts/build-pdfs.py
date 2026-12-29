@@ -572,7 +572,7 @@ class BrandedDocTemplate(BaseDocTemplate):
             ("Event Date", "Friday, June 18, 2027  |  8:00 AM - 5:00 PM EAT (UTC+3)"),
             ("Proposed Venue", "Zetech University, Ruiru, Kiambu County, Kenya (pending confirmation)"),
             ("Format", "One-day in-person workshop  |  6 hours hands-on Python instruction"),
-            ("Scale", "Expected 60 participants  |  6 planned mentors (10:1 target ratio)"),
+            ("Scale", "Expected 100+ participants  |  6 planned mentors (10:1 target ratio)"),
             ("Organiser", "GDG on Campus Zetech (independent student developer community)"),
             ("License", "MIT License  |  Public reusable educational materials"),
         ]

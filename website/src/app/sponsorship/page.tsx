@@ -31,7 +31,7 @@ export default function SponsorshipPage() {
             Sponsorship Prospectus
           </h1>
           <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">
-            Support practical Python education for approximately{" "}
+            Support practical Python education for{" "}
             <strong>{EVENT.expectedParticipants} university students and emerging developers</strong>{" "}
             on {EVENT.date}.
           </p>

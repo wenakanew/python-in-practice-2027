@@ -2,7 +2,7 @@
 
 **Organiser:** GDG on Campus Zetech  
 **Event Date:** Friday, June 18, 2027 · 8:00 AM – 5:00 PM EAT  
-**Planned Mentors:** 6 (target ratio: **1 mentor per 10 participants** for ~60 attendees — subject to confirmation)
+**Planned Mentors:** 6 (target ratio: **1 mentor per 10 participants** for ~100+ attendees — subject to confirmation)
 
 ---
 

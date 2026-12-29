@@ -98,7 +98,7 @@ export default function HomePage() {
                 Expected Learners
               </dt>
               <dd className="mt-1 text-2xl font-bold text-white sm:text-3xl">
-                ~{EVENT.expectedParticipants}
+                {EVENT.expectedParticipants}
               </dd>
               <dd className="mt-0.5 text-xs text-slate-400">Students &amp; emerging devs</dd>
             </div>

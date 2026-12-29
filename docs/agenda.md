@@ -3,7 +3,7 @@
 - **Date:** Friday, June 18, 2027
 - **Time:** 8:00 AM – 5:00 PM EAT (East Africa Time, UTC+3)
 - **Proposed Venue:** Zetech University, Ruiru, Kiambu County, Kenya *(subject to confirmation)*
-- **Expected Attendance:** 60 participants · **Planned Mentors:** 6 (10:1 target ratio, subject to confirmation)
+- **Expected Attendance:** 100+ participants · **Planned Mentors:** 6 (10:1 target ratio, subject to confirmation)
 - **Total Hands-On Technical Instruction:** **6 hours exactly** (4 sessions × 90 minutes)
 
 > **Instructional Hours Calculation:** Only **Sessions 1, 2, 3, and 4** (90 minutes each = 360 minutes = **6.0 hours**) are counted as hands-on Python instruction. Registration, opening remarks, the lightning introduction, coffee/refreshment breaks, lunch, the panel discussion, and closing remarks are **excluded** from instructional hours.

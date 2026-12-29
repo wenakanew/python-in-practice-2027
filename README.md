@@ -14,7 +14,7 @@ Official public repository, event website, detailed **6-hour Python technical cu
 | **Organiser** | GDG on Campus Zetech (student developer community at Zetech University) |
 | **Date & Time** | Friday, June 18, 2027 · 8:00 AM – 5:00 PM EAT (UTC+3) |
 | **Proposed Venue** | Zetech University, Ruiru, Kiambu County, Kenya *(subject to confirmation)* |
-| **Expected Attendance** | 60 participants |
+| **Expected Attendance** | 100+ participants |
 | **Planned Mentors** | 6 volunteer mentors (target **10:1** participant-to-mentor ratio; *open positions, not yet confirmed*) |
 | **Technical Instruction** | **6 hours exactly** (4 × 90-minute hands-on sessions; breaks, lunch, panel, opening & closing excluded) |
 | **Format** | One-day, in-person, hands-on Python workshop with live coding, collaborative development & practitioner panel |

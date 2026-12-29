@@ -12,7 +12,7 @@
 3. **Checkpoint announcements:** Call out remaining time at **3:20 PM** (start coding), **3:45 PM** (10 min left to build), **3:55 PM** (stop adding features — test & document!), and **4:10 PM** (demos start).
 4. **Prevent one-person coding:** Encourage driver/navigator rotation so newer learners type, test, or document.
 
-## Managing Demonstrations at 60-Participant Scale
+## Managing Demonstrations at 100+-Participant Scale
 
 Choose the format that fits the final team count:
 - **8 or fewer teams:** 90-second lightning demo per team (12 min) + 3 min collective reflection.
